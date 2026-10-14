@@ -1,0 +1,209 @@
+
+{
+    "items": [
+      {
+        "name": "Apple Inc.",
+        "code": "AAPL",
+        "price": 150.00,
+        "price_history": [
+          {"timestamp": "2024-01-21T09:00:00", "price": 108.50},
+          {"timestamp": "2024-01-21T10:00:00", "price": 119.20},
+          {"timestamp": "2024-01-21T11:00:00", "price": 121.00},
+          {"timestamp": "2024-01-21T12:00:00", "price": 148.80},
+          {"timestamp": "2024-01-21T13:00:00", "price": 150.50},
+          {"timestamp": "2024-01-21T14:00:00", "price": 122.00},
+          {"timestamp": "2024-01-21T15:00:00", "price": 119.75},
+          {"timestamp": "2024-01-21T16:00:00", "price": 101.50},
+          {"timestamp": "2024-01-21T17:00:00", "price": 120.20},
+          {"timestamp": "2024-01-21T18:00:00", "price": 150.00}
+        ]
+      },
+      {
+        "name": "Microsoft Corp.",
+        "code": "MSFT",
+        "price": 300.25,
+        "price_history": [
+          {"timestamp": "2024-01-21T09:00:00", "price": 209.80},
+          {"timestamp": "2024-01-21T10:00:00", "price": 350.00},
+          {"timestamp": "2024-01-21T11:00:00", "price": 310.50},
+          {"timestamp": "2024-01-21T12:00:00", "price": 219.90},
+          {"timestamp": "2024-01-21T13:00:00", "price": 320.75},
+          {"timestamp": "2024-01-21T14:00:00", "price": 239.60},
+          {"timestamp": "2024-01-21T15:00:00", "price": 320.20},
+          {"timestamp": "2024-01-21T16:00:00", "price": 229.95},
+          {"timestamp": "2024-01-21T17:00:00", "price": 350.10},
+          {"timestamp": "2024-01-21T18:00:00", "price": 300.25}
+        ]
+      },
+      {
+        "name": "HP Inc.",
+        "code": "HPQ",
+        "price": 68.79,
+        "price_history": [
+          {"timestamp": "2024-01-21T09:00:00", "price": 53.79},
+          {"timestamp": "2024-01-21T10:00:00", "price": 59.79},
+          {"timestamp": "2024-01-21T11:00:00", "price": 57.79},
+          {"timestamp": "2024-01-21T12:00:00", "price": 61.79},
+          {"timestamp": "2024-01-21T13:00:00", "price": 62.79},
+          {"timestamp": "2024-01-21T14:00:00", "price": 67.79},
+          {"timestamp": "2024-01-21T15:00:00", "price": 60.79},
+          {"timestamp": "2024-01-21T16:00:00", "price": 55.79},
+          {"timestamp": "2024-01-21T17:00:00", "price": 62.79},
+          {"timestamp": "2024-01-21T18:00:00", "price": 68.79}
+        ]
+      },
+      {
+        "name": "Alphabet Inc.",
+        "code": "GOOGL",
+        "price": 2800.50,
+        "price_history": [
+          {"timestamp": "2024-01-21T09:00:00", "price": 2001.00},
+          {"timestamp": "2024-01-21T10:00:00", "price": 2100.20},
+          {"timestamp": "2024-01-21T11:00:00", "price": 2300.80},
+          {"timestamp": "2024-01-21T12:00:00", "price": 2200.40},
+          {"timestamp": "2024-01-21T13:00:00", "price": 2000.90},
+          {"timestamp": "2024-01-21T14:00:00", "price": 2300.60},
+          {"timestamp": "2024-01-21T15:00:00", "price": 2400.30},
+          {"timestamp": "2024-01-21T16:00:00", "price": 2200.70},
+          {"timestamp": "2024-01-21T17:00:00", "price": 2100.95},
+          {"timestamp": "2024-01-21T18:00:00", "price": 2800.50}
+        ]
+      },
+      {
+        "name": "Uber Inc.",
+        "code": "UBER",
+        "price": 68.79,
+        "price_history": [
+          {"timestamp": "2024-01-21T09:00:00", "price": 53.79},
+          {"timestamp": "2024-01-21T10:00:00", "price": 59.79},
+          {"timestamp": "2024-01-21T11:00:00", "price": 57.79},
+          {"timestamp": "2024-01-21T12:00:00", "price": 61.79},
+          {"timestamp": "2024-01-21T13:00:00", "price": 62.79},
+          {"timestamp": "2024-01-21T14:00:00", "price": 67.79},
+          {"timestamp": "2024-01-21T15:00:00", "price": 60.79},
+          {"timestamp": "2024-01-21T16:00:00", "price": 55.79},
+          {"timestamp": "2024-01-21T17:00:00", "price": 62.79},
+          {"timestamp": "2024-01-21T18:00:00", "price": 68.79}
+        ]
+      },
+      {
+        "name": "Facebook Inc.",
+        "code": "FB",
+        "price": 340.20,
+        "price_history": [
+          {"timestamp": "2024-01-21T09:00:00", "price": 309.80},
+          {"timestamp": "2024-01-21T10:00:00", "price": 320.50},
+          {"timestamp": "2024-01-21T11:00:00", "price": 300.10},
+          {"timestamp": "2024-01-21T12:00:00", "price": 310.80},
+          {"timestamp": "2024-01-21T13:00:00", "price": 320.30},
+          {"timestamp": "2024-01-21T14:00:00", "price": 330.60},
+          {"timestamp": "2024-01-21T15:00:00", "price": 379.95},
+          {"timestamp": "2024-01-21T16:00:00", "price": 360.40},
+          {"timestamp": "2024-01-21T17:00:00", "price": 330.70},
+          {"timestamp": "2024-01-21T18:00:00", "price": 340.20}
+        ]
+      },
+      {
+        "name": "Mastercard Inc.",
+        "code": "MA",
+        "price": 170.40,
+        "price_history": [
+          {"timestamp": "2024-01-21T09:00:00", "price": 100.50},
+          {"timestamp": "2024-01-21T10:00:00", "price": 110.20},
+          {"timestamp": "2024-01-21T11:00:00", "price": 130.80},
+          {"timestamp": "2024-01-21T12:00:00", "price": 110.40},
+          {"timestamp": "2024-01-21T13:00:00", "price": 100.90},
+          {"timestamp": "2024-01-21T14:00:00", "price": 160.60},
+          {"timestamp": "2024-01-21T15:00:00", "price": 120.30},
+          {"timestamp": "2024-01-21T16:00:00", "price": 110.70},
+          {"timestamp": "2024-01-21T17:00:00", "price": 150.95},
+          {"timestamp": "2024-01-21T18:00:00", "price": 170.40}
+        ]
+      },
+      {
+        "name": "Visa Inc.",
+        "code": "V",
+        "price": 230.90,
+        "price_history": [
+          {"timestamp": "2024-01-21T09:00:00", "price": 251.00},
+          {"timestamp": "2024-01-21T10:00:00", "price": 210.50},
+          {"timestamp": "2024-01-21T11:00:00", "price": 200.80},
+          {"timestamp": "2024-01-21T12:00:00", "price": 291.10},
+          {"timestamp": "2024-01-21T13:00:00", "price": 220.90},
+          {"timestamp": "2024-01-21T14:00:00", "price": 231.30},
+          {"timestamp": "2024-01-21T15:00:00", "price": 250.60},
+          {"timestamp": "2024-01-21T16:00:00", "price": 210.95},
+          {"timestamp": "2024-01-21T17:00:00", "price": 221.15},
+          {"timestamp": "2024-01-21T18:00:00", "price": 230.90}
+        ]
+      },
+      {
+        "name": "Intel Corp.",
+        "code": "INTC",
+        "price": 42.60,
+        "price_history": [
+          {"timestamp": "2024-01-21T09:00:00", "price": 47.60},
+          {"timestamp": "2024-01-21T10:00:00", "price": 41.60},
+          {"timestamp": "2024-01-21T11:00:00", "price": 42.60},
+          {"timestamp": "2024-01-21T12:00:00", "price": 46.60},
+          {"timestamp": "2024-01-21T13:00:00", "price": 39.60},
+          {"timestamp": "2024-01-21T14:00:00", "price": 34.60},
+          {"timestamp": "2024-01-21T15:00:00", "price": 46.60},
+          {"timestamp": "2024-01-21T16:00:00", "price": 50.60},
+          {"timestamp": "2024-01-21T17:00:00", "price": 45.60},
+          {"timestamp": "2024-01-21T18:00:00", "price": 42.60}
+        ]
+      },
+      {
+        "name": "Siemens AG.",
+        "code": "SIE",
+        "price": 175.80,
+        "price_history": [
+          {"timestamp": "2024-01-21T09:00:00", "price": 126.20},
+          {"timestamp": "2024-01-21T10:00:00", "price": 145.50},
+          {"timestamp": "2024-01-21T11:00:00", "price": 115.90},
+          {"timestamp": "2024-01-21T12:00:00", "price": 106.40},
+          {"timestamp": "2024-01-21T13:00:00", "price": 125.75},
+          {"timestamp": "2024-01-21T14:00:00", "price": 146.10},
+          {"timestamp": "2024-01-21T15:00:00", "price": 155.30},
+          {"timestamp": "2024-01-21T16:00:00", "price": 195.80},
+          {"timestamp": "2024-01-21T17:00:00", "price": 136.00},
+          {"timestamp": "2024-01-21T18:00:00", "price": 175.80}
+        ]
+      },
+      {
+        "name": "Xiaomi Corp.",
+        "code": "HKG",
+        "price": 175.80,
+        "price_history": [
+          {"timestamp": "2024-01-21T09:00:00", "price": 126.20},
+          {"timestamp": "2024-01-21T10:00:00", "price": 145.50},
+          {"timestamp": "2024-01-21T11:00:00", "price": 115.90},
+          {"timestamp": "2024-01-21T12:00:00", "price": 106.40},
+          {"timestamp": "2024-01-21T13:00:00", "price": 125.75},
+          {"timestamp": "2024-01-21T14:00:00", "price": 146.10},
+          {"timestamp": "2024-01-21T15:00:00", "price": 155.30},
+          {"timestamp": "2024-01-21T16:00:00", "price": 195.80},
+          {"timestamp": "2024-01-21T17:00:00", "price": 136.00},
+          {"timestamp": "2024-01-21T18:00:00", "price": 175.80}
+        ]
+      },
+      {
+        "name": "Netflix Inc.",
+        "code": "NFLX",
+        "price": 554.48,
+        "price_history": [
+          {"timestamp": "2024-01-21T09:00:00", "price": 500.18},
+          {"timestamp": "2024-01-21T10:00:00", "price": 490.11},
+          {"timestamp": "2024-01-21T11:00:00", "price": 520.22},
+          {"timestamp": "2024-01-21T12:00:00", "price": 460.48},
+          {"timestamp": "2024-01-21T13:00:00", "price": 510.48},
+          {"timestamp": "2024-01-21T14:00:00", "price": 490.48},
+          {"timestamp": "2024-01-21T15:00:00", "price": 460.48},
+          {"timestamp": "2024-01-21T16:00:00", "price": 500.48},
+          {"timestamp": "2024-01-21T17:00:00", "price": 490.48},
+          {"timestamp": "2024-01-21T18:00:00", "price": 554.48}
+        ]
+      }
+    ]
+  }

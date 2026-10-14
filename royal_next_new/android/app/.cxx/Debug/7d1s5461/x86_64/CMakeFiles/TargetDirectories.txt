@@ -1,0 +1,2 @@
+E:/Royal Next New/royal_next_new/android/app/.cxx/Debug/7d1s5461/x86_64/CMakeFiles/edit_cache.dir
+E:/Royal Next New/royal_next_new/android/app/.cxx/Debug/7d1s5461/x86_64/CMakeFiles/rebuild_cache.dir

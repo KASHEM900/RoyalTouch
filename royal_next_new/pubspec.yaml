@@ -1,0 +1,108 @@
+
+name: royal_next_app
+description: "Empowering your financial journey."
+publish_to: "none"
+
+version: 5.0.1+25
+
+environment:
+  sdk: ">=3.2.3 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  provider: ^6.1.1
+  intl: ^0.19.0
+  google_fonts: ^6.2.1
+  get_it: ^7.2.0
+  get: ^4.6.1
+  get_storage: ^2.0.3
+
+  awesome_dialog: ^2.2.1
+
+  syncfusion_flutter_datepicker: ^24.2.9
+
+  flutter_form_builder: ^9.2.1
+  flutter_datetime_picker: ^1.5.1
+
+  rive: ^0.14.9
+
+  flutter_sslcommerz: ^2.2.2-nullsafety.0
+
+  uuid: ^4.0.0
+  fluttertoast: ^8.2.12
+
+  local_auth: ^2.3.0
+  url_launcher: ^6.2.2
+
+  device_info_plus: ^9.1.2
+
+  image: ^4.0.0
+  pdfx: ^2.9.0
+  path_provider: ^2.1.1
+
+  shared_preferences: ^2.2.2
+  fl_chart: ^0.66.0
+  image_picker: ^1.2.0
+  package_info_plus: ^9.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.11
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo/icon.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/data/news.json
+    - assets/data/crypto.json
+    - assets/data/stocks.json
+    - assets/data/assets.json
+    - assets/data/notifications.json
+
+    - assets/images/IPOGenieLogo.png
+    - assets/images/logo.png
+    - assets/images/standard-chartered.png
+    - assets/images/ebl.png
+
+    - assets/pictures/
+    - assets/avatars/
+    - assets/vector/
+    - assets/logo/
+    - assets/onboarding/
+
+    - assets/bo/Individual.png
+    - assets/bo/Joint.png
+
+    - assets/images/tradeFast.png
+    - assets/images/Tradefast_Logo_With_royal.png
+    - assets/images/appStore.png
+    - assets/images/googlePlay.png
+
+flutter_native_splash:
+  color: "#ffffff"
+  background_image: "assets/logo/splash.png"
+  image: "assets/logo/splash.png"
+  branding: "assets/logo/splash.png"
+
+  color_dark: "#121212"
+  image_dark: "assets/logo/splash.png"
+  branding_dark: "assets/logo/splash.png"
+
+  android_12:
+    image: assets/logo/splash.png
+    icon_background_color: "#ffffff"
+    image_dark: assets/logo/splash.png
+    icon_background_color_dark: "#121212"

@@ -1,0 +1,2 @@
+E:/LATEST CURRENT PROJECT/RoyalTouch/royal_next_new/android/app/.cxx/Debug/402qq6w2/arm64-v8a/CMakeFiles/edit_cache.dir
+E:/LATEST CURRENT PROJECT/RoyalTouch/royal_next_new/android/app/.cxx/Debug/402qq6w2/arm64-v8a/CMakeFiles/rebuild_cache.dir
