@@ -129,10 +129,10 @@ class _HotDealsState extends State<HotDeals> {
                       ),
                     ),
                     Expanded(
-                      flex: 3,
+                      flex: widget.longVersion ? 4 : 3,
                       child: Container(
-                        margin: const EdgeInsets.fromLTRB(8, 0, 8, 8),
-                        padding: const EdgeInsets.symmetric(vertical: 4),
+                        margin: const EdgeInsets.fromLTRB(8, 0, 8, 4),
+                        padding: const EdgeInsets.fromLTRB(0, 4, 0, 8),
                         decoration: BoxDecoration(
                           color: Colors.white.withValues(alpha: 0.12),
                           borderRadius: BorderRadius.circular(8),
@@ -161,8 +161,6 @@ class _HotDealsState extends State<HotDeals> {
                         ),
                       ),
                     ),
-                    if (widget.longVersion)
-                      const Expanded(flex: 1, child: SizedBox()),
                   ],
                 ),
               );
@@ -211,7 +209,7 @@ class Deal extends StatelessWidget {
                 alignment: Alignment.center,
                 child: SizedBox(
                   height: 27,
-                  width: 38,
+                  width: double.infinity,
                   child: indexId == AssetType.Stock.name
                       ? Container(
                           decoration: BoxDecoration(
@@ -237,19 +235,19 @@ class Deal extends StatelessWidget {
                             shape: BoxShape.circle,
                           ),
                           child: Center(
-                            child: //Icon(Icons.incomplete_circle,
-                                Text(
-                              double.tryParse(indexDeviation)! > 0
-                                  ? '↑ ' + indexDeviation
-                                  : '↓ ' + indexDeviation,
-                              // text: deal.$2.value > 0 ? '↑' : '↓',
-                              // Icon(crypto_icons_map[deal.$2.key],
-                              style: TextStyle(
-                                fontSize: 9,
-                                fontWeight: FontWeight.bold,
-                                color: (double.tryParse(indexDeviation)! >= 0
-                                    ? const Color.fromARGB(255, 202, 17, 219)
-                                    : Color.fromARGB(255, 165, 21, 10)),
+                            child: FittedBox(
+                              fit: BoxFit.scaleDown,
+                              child: Text(
+                                double.tryParse(indexDeviation)! > 0
+                                    ? '↑ $indexDeviation'
+                                    : '↓ $indexDeviation',
+                                style: TextStyle(
+                                  fontSize: 9,
+                                  fontWeight: FontWeight.bold,
+                                  color: (double.tryParse(indexDeviation)! >= 0
+                                      ? const Color.fromARGB(255, 202, 17, 219)
+                                      : Color.fromARGB(255, 165, 21, 10)),
+                                ),
                               ),
                             ),
                           ),
@@ -301,26 +299,26 @@ class Deal extends StatelessWidget {
               // ),
               child: Align(
                 alignment: Alignment.center,
-                child: FittedRichText(
-                  child: RichText(
-                    text: TextSpan(
-                        // text: deal.$2.value > 0 ? '↑' : '↓',
-                        style: TextStyle(
-                          fontSize: 19,
-                          fontWeight: FontWeight.bold,
-                          // color:
-                          //  (deal.$2.value > 0 ? Colors.green : Colors.red),
-                        ),
-                        children: [
-                          TextSpan(
-                            text:
-                                capitalValue, //" ${deal.$2.value.abs().toStringAsFixed(1)}%",
-                            style: TextStyle(
-                                fontSize: 15,
-                                color: Theme.of(context).colorScheme.onPrimary,
-                                fontWeight: FontWeight.w500),
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: FittedRichText(
+                    child: RichText(
+                      text: TextSpan(
+                          style: TextStyle(
+                            fontSize: 19,
+                            fontWeight: FontWeight.bold,
                           ),
-                        ]),
+                          children: [
+                            TextSpan(
+                              text: capitalValue,
+                              style: TextStyle(
+                                  fontSize: 15,
+                                  color:
+                                      Theme.of(context).colorScheme.onPrimary,
+                                  fontWeight: FontWeight.w500),
+                            ),
+                          ]),
+                    ),
                   ),
                 ),
               ),

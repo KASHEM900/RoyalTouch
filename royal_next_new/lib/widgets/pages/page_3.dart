@@ -225,7 +225,10 @@ class StocksSliverAppBar extends SliverPersistentHeaderDelegate {
               Expanded(
                   flex: 5,
                   child: Padding(
-                    padding: const EdgeInsets.all(16.0),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 6.0,
+                      vertical: 16.0,
+                    ),
                     child: Row(
                       children: [
                         Expanded(

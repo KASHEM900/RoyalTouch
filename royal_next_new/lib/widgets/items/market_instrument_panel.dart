@@ -78,7 +78,7 @@ class MarketInstrumentPanel extends StatelessWidget {
             child: Container(
               width: double.infinity,
               margin: const EdgeInsets.only(bottom: 2),
-              padding: const EdgeInsets.symmetric(vertical: 5, horizontal: 4),
+              padding: const EdgeInsets.fromLTRB(4, 5, 4, 10),
               decoration: BoxDecoration(
                 color: Colors.white.withValues(alpha: 0.12),
                 border: Border.all(
