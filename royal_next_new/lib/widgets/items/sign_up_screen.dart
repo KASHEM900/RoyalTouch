@@ -15,6 +15,13 @@ class SignUpScreen extends StatefulWidget {
 class _SignUpScreenState extends State<SignUpScreen> {
   final _formKey = GlobalKey<FormState>();
   final TextEditingController _editPhoneController = TextEditingController();
+  String _selectedOtpMethod = 'sms';
+
+  @override
+  void dispose() {
+    _editPhoneController.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -114,6 +121,10 @@ class _SignUpScreenState extends State<SignUpScreen> {
                     const SizedBox(
                       height: 32,
                     ),
+                    _buildOtpMethodSelector(),
+                    const SizedBox(
+                      height: 24,
+                    ),
                     _buildNextButton(),
                     const SizedBox(
                       height: 16,
@@ -128,8 +139,116 @@ class _SignUpScreenState extends State<SignUpScreen> {
     );
   }
 
+  Widget _buildOtpMethodSelector() {
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Text(
+            'Send OTP via',
+            style: TextStyle(
+              fontSize: 15,
+              fontWeight: FontWeight.w600,
+            ),
+          ),
+          const SizedBox(height: 10),
+          Row(
+            children: [
+              Expanded(
+                child: _buildOtpMethodOption(
+                  value: 'sms',
+                  label: 'SMS',
+                  description: 'Text message',
+                  icon: Icons.sms_outlined,
+                ),
+              ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: _buildOtpMethodOption(
+                  value: 'mail',
+                  label: 'Email',
+                  description: 'Email address',
+                  icon: Icons.mail_outline,
+                ),
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildOtpMethodOption({
+    required String value,
+    required String label,
+    required String description,
+    required IconData icon,
+  }) {
+    final isSelected = _selectedOtpMethod == value;
+    final primaryColor = Theme.of(context).primaryColor;
+
+    return InkWell(
+      onTap: () {
+        setState(() {
+          _selectedOtpMethod = value;
+        });
+      },
+      borderRadius: BorderRadius.circular(14),
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 180),
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 12),
+        decoration: BoxDecoration(
+          color: isSelected
+              ? primaryColor.withValues(alpha: 0.08)
+              : Colors.white,
+          borderRadius: BorderRadius.circular(14),
+          border: Border.all(
+            color: isSelected ? primaryColor : Colors.grey.shade300,
+            width: isSelected ? 1.5 : 1,
+          ),
+        ),
+        child: Row(
+          children: [
+            Icon(
+              icon,
+              color: isSelected ? primaryColor : Colors.grey.shade600,
+              size: 22,
+            ),
+            const SizedBox(width: 8),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    label,
+                    style: TextStyle(
+                      color: isSelected ? primaryColor : Colors.black87,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                  const SizedBox(height: 2),
+                  Text(
+                    description,
+                    style: TextStyle(
+                      color: Colors.grey.shade600,
+                      fontSize: 11,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            if (isSelected)
+              Icon(Icons.check_circle, color: primaryColor, size: 18),
+          ],
+        ),
+      ),
+    );
+  }
+
   Widget _buildNumberRow() {
-    String pattern = r'(^(?:\+88|01)?\d{11}$)';
+    //String pattern = r'(^(?:\+88|01)?\d{11}$)';
+    String pattern = r'^(?:\+?[1-9]\d{0,2}[\s-]?)?(?:\d[\s-]?){7,14}\d$';
     RegExp regExp = RegExp(pattern);
 
     return Padding(
@@ -138,7 +257,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
         //enabled: !_controller.isLoading.value,
         controller: _editPhoneController,
         keyboardType: TextInputType.phone,
-        maxLength: 11,
+        maxLength: 15,
         buildCounter: (BuildContext context,
                 {int? currentLength, int? maxLength, bool? isFocused}) =>
             null,
@@ -192,7 +311,10 @@ class _SignUpScreenState extends State<SignUpScreen> {
               if (enableButton) {
                 if (_formKey.currentState!.validate()) {
                   otpController.fetchOtp(
-                      _editPhoneController.text, widget.title);
+                    _editPhoneController.text,
+                    widget.title,
+                    _selectedOtpMethod,
+                  );
                 }
               } else {
                 return;

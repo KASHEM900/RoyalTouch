@@ -44,8 +44,8 @@ import 'package:royal_next_app/model/bo_Second_AcHolder_model.dart';
 import 'package:royal_next_app/model/bo_acHolder_address_model.dart';
 
 class RemoteService extends GetConnect {
-  static const _baseUrl = "https://royaltouch.royalcapitalbd.com/";
-  //static const _baseUrl = "http://159.21.2.56:5000/";
+  //static const _baseUrl = "https://royaltouch.royalcapitalbd.com/";
+  static const _baseUrl = "http://159.21.2.56:5000/";
   //static const _baseUrl = "http://159.21.2.56:59920/";
   static var client = http.Client();
 
@@ -153,13 +153,18 @@ class RemoteService extends GetConnect {
     return result;
   }
 
-  static Future<OtpResponse?> fetchOtpRegistration(String mobileNo) async {
+  static Future<OtpResponse?> fetchOtpRegistration(
+      String mobileNo, String getway) async {
     var url = Uri.parse("${_baseUrl}api/registration");
     var response = await client.post(url,
         headers: <String, String>{
           'Content-Type': 'application/json; charset=utf-8',
         },
-        body: jsonEncode({'mobileNo': mobileNo, 'message': "Otp"}));
+        body: jsonEncode({
+          'mobileNo': mobileNo,
+          'message': "Otp",
+          'getway': getway,
+        }));
 
     if (response.statusCode == 200) {
       //if (kDebugMode) {

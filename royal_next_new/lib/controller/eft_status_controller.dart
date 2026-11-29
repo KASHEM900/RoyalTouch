@@ -40,6 +40,7 @@ class EftStatusController extends GetxController {
     try {
       isSubmitting(true);
       var info = await RemoteService.submitEft(amount, aCode);
+      print("API Response: $info");
       if (info == null) {
         _showEftMessage(
           title: 'Request failed',

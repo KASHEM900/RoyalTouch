@@ -25,7 +25,7 @@ class OtpController extends GetxController {
     return response.value;
   }
 
-  void fetchOtp(String mobileNo, String title) async {
+  void fetchOtp(String mobileNo, String title, String getway) async {
     //print("OTP");
     try {
       isLoading(true);
@@ -34,7 +34,8 @@ class OtpController extends GetxController {
       switch (title) {
         case AppConstants.registrationTitle:
           {
-            otpValue = await RemoteService.fetchOtpRegistration(mobileNo);
+            otpValue =
+                await RemoteService.fetchOtpRegistration(mobileNo, getway);
           }
           break;
         case AppConstants.resetPasswordTitle:

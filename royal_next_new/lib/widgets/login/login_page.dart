@@ -495,7 +495,7 @@ class _LoginPageState extends State<LoginPage> {
                       child: TextFormField(
                         controller: _textFieldController,
                         keyboardType: TextInputType.phone,
-                        maxLength: 11,
+                        maxLength: 15,
                         buildCounter: (BuildContext context,
                                 {int? currentLength,
                                 int? maxLength,
